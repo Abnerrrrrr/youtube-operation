@@ -6,6 +6,64 @@
 
 ---
 
+## 📊 Dashboard Preview
+
+8 页交互式看板,从总览到视频明细,聚焦**内容运营 · 互动归因 · 漏斗留存** 五大主题 👇
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/overview.png" alt="Overview Dashboard" /></td>
+    <td width="50%"><img src="docs/screenshots/funnel.png" alt="Funnel Dashboard" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>📊 总览</b><br /><sub>核心 KPI · 分类占比 · Top 频道 · 国家切换</sub></td>
+    <td align="center"><b>🔻 漏斗留存</b><br /><sub>上榜 → 点赞 → 评论 → 高互动 · 创作者留存</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/trending.png" alt="Trending Dashboard" /></td>
+    <td width="50%"><img src="docs/screenshots/engagement.png" alt="Engagement Dashboard" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🔥 热门趋势</b><br /><sub>Top 10 · 多分类对比 · 10 国实时切换</sub></td>
+    <td align="center"><b>💬 互动率</b><br /><sub>分布 + 散点 + 10 国点赞/评论对比</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><br /><br /><sub style="color:#888">📸 截图待补充</sub><br /><sub style="color:#888">本地启动后访问 <code>/time</code> 查看</sub><br /><br /></td>
+    <td width="50%"><img src="docs/screenshots/channels.png" alt="Channels Dashboard" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>⏰ 时间规律</b><br /><sub>7×24 热力图 · 周末 vs 工作日分布</sub></td>
+    <td align="center"><b>📺 频道分析</b><br /><sub>集中度 · 散点矩阵 · Top 30 表</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/rootcause.png" alt="RootCause Dashboard" /></td>
+    <td width="50%"><img src="docs/screenshots/videos.png" alt="Videos Dashboard" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🩺 归因诊断</b><br /><sub>周环比 + 5 项自动归因检查 · <a href="#-rootcause-完整预览">↓ 完整预览</a></sub></td>
+    <td align="center"><b>📋 视频明细</b><br /><sub>分页表格 · 国家/分类/关键词筛选</sub></td>
+  </tr>
+</table>
+
+### 🩺 RootCause 完整预览
+
+`归因诊断` 页面内容较长(超出单屏),这里展示完整滚动视图:
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/screenshots/rootcause_top.png" alt="RootCause - 顶部" /></td>
+    <td width="50%"><img src="docs/screenshots/rootcause_bottom.png" alt="RootCause - 底部" /></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>↑ 顶部:周环比 + 5 项自动归因检查</sub></td>
+    <td align="center"><sub>↓ 底部:深度钻取与图表细节</sub></td>
+  </tr>
+</table>
+
+> 想本地部署?见下方 [三、快速启动](#三快速启动) 6 步走通。
+
+---
+
 ## 一、项目简介
 
 数据集来自 Kaggle 上的 **[Trending YouTube Video Statistics](https://www.kaggle.com/datasnaek/youtube-new)**,包含 10 个国家(US/GB/DE/FR/CA/IN/JP/KR/MX/RU)2017-11 至 2018-06 共 7 个月的 trending 视频快照,约 39.5 万行原始数据。
