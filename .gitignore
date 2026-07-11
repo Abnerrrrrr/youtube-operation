@@ -1,0 +1,46 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+profile_default/
+*.ipynb_checkpoints
+
+# ===== Virtual env =====
+.venv/
+venv/
+env/
+
+# ===== Secrets (local MySQL credentials) =====
+.env
+!.env.example
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ===== Frontend =====
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+
+# ===== Raw data (downloaded from Kaggle, not committed) =====
+# Keep the directory + its instructions, ignore the CSVs/JSONs
+data/*
+!data/.gitkeep
+!data/README.md
